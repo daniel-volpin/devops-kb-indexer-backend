@@ -7,7 +7,7 @@ kaggle==1.5.12
 # from siamak's KMS-generic
 requests==2.25.1
 BeautifulSoup4==4.11.1
-lxml==4.9.1
+lxml==6.1.0
 validators==0.20.0
 spacy==3.4.1
 colorama==0.4.6
